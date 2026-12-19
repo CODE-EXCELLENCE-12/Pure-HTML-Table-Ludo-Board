@@ -2,7 +2,7 @@
 
 A creative Ludo board built using pure HTML and HTML table elements.
 
-![Pure HTML Table Ludo Board Preview](./assets/ludo-board.png)
+![Pure HTML Table Ludo Board Preview](./images/ludo-board.png)
 
 A complete, structured Ludo board built **100% with pure HTML**—zero CSS, zero JavaScript. This project was created as a hands-on class assignment to push the boundaries of HTML table architecture and layout discipline using only foundational markup and native HTML attributes.
 
