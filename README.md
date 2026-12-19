@@ -9,4 +9,4 @@ This project demonstrates how HTML table elements can be used to create a struct
 ## Technologies Used
 • HTML5
 ## Live Demo
-[View Live Ludo Board](https://bint-e-farooq12.github.io/Pure-HTML-Table-Ludo-Board/)
+[View Live Ludo Board](https://code-excellence-12.github.io/Pure-HTML-Table-Ludo-Board/)
